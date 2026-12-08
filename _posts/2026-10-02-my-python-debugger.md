@@ -1,7 +1,7 @@
 ---
 layout: post
 topics: [Python, Debugging]
-source_code: https://github.com/katarinabluu-gosegulover/python-mini-debugger
+source_code: https://github.com/segyunhercent/python-mini-debugger
 analysis_info:
   - label: 구현 대상
     value: sys.settrace() 기반 Python 디버거
@@ -228,7 +228,7 @@ print values
 print len(values)
 ~~~
 
-명령 전체의 사용법은 이 글에 다시 옮기지 않고 [사용 매뉴얼](https://github.com/katarinabluu-gosegulover/python-mini-debugger/blob/main/MANUAL.md)에 따로 정리해놓았다.
+명령 전체의 사용법은 이 글에 다시 옮기지 않고 [사용 매뉴얼](https://github.com/segyunhercent/python-mini-debugger/blob/main/MANUAL.md)에 따로 정리해놓았다.
 
 ## 만들고 나서 달라진 점
 
@@ -255,6 +255,6 @@ breakpoint의 우선순위를 함께 결정해야 했다. 읽을 때보다 직�
 [^python-settrace]: [Python 표준 문서 — `sys.settrace()`](https://docs.python.org/3/library/sys.html#sys.settrace)
 [^python-frame]: [Python 표준 문서 — Frame objects](https://docs.python.org/3/reference/datamodel.html#frame-objects)
 [^python-with]: [Python 언어 참조 — `with` 문](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement)
-[^debugger-source]: [`debugger.py` 구현](https://github.com/katarinabluu-gosegulover/python-mini-debugger/blob/main/debugger.py)
-[^debugger-tests]: [통합 테스트 8개](https://github.com/katarinabluu-gosegulover/python-mini-debugger/blob/main/tests/test_debugger.py)
+[^debugger-source]: [`debugger.py` 구현](https://github.com/segyunhercent/python-mini-debugger/blob/main/debugger.py)
+[^debugger-tests]: [통합 테스트 8개](https://github.com/segyunhercent/python-mini-debugger/blob/main/tests/test_debugger.py)
 
