@@ -5,7 +5,7 @@ GitHub Pages + Jekyll 기반의 카테고리형 개인 블로그입니다.
 
 ## 주소
 
-- 현재 저장소 이름을 유지하면 사이트 주소는 `https://katarinabluu-gosegulover.github.io/Hercent.github.io/` 입니다.
+- 현재 저장소 이름을 유지하면 사이트 주소는 `https://segyunhercent.github.io/Hercent.github.io/` 입니다.
 
 ## 배포 방식
 
