@@ -1,7 +1,7 @@
 title: Hercent Archive
 description: Hercent의 보안 연구 노트. 취약점 분석, CTF 풀이, 직접 만든 도구와 학습 기록.
 baseurl: "/Hercent.github.io"
-url: "https://katarinabluu-gosegulover.github.io"
+url: "https://segyunhercent.github.io"
 timezone: Asia/Seoul
 markdown: kramdown
 permalink: /posts/:slug/
