@@ -64,7 +64,7 @@ async function main() {
     await checkPalette();
     assert.equal(await page.locator('.map-node').count(), 8);
     assert.equal(await page.locator('.terminal-profile .profile-facts > div').count(), 3);
-    assert((await page.locator('.terminal-profile .profile-identity img').getAttribute('src')).startsWith('https://github.com/katarinabluu-gosegulover.png'));
+    assert((await page.locator('.terminal-profile .profile-identity img').getAttribute('src')).startsWith('https://github.com/segyunhercent.png'));
     const mapCounts = await page.locator('.map-node-copy > span').allTextContents();
     assert.equal(mapCounts.reduce((sum, text) => sum + (parseInt(text, 10) || 0), 0), 41);
     for (const href of await page.locator('.map-node').evaluateAll(nodes => nodes.map(node => node.href))) {
